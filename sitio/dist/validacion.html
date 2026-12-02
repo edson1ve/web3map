@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validación · Chainstack · Atlas y espejo de validación</title>
+<meta name="description" content="Sitio documental del modelo monetario de Cripto Inversiones: el atlas Web3 de referencia y la validación de la casa contra ese mapa, generados desde el repositorio.">
+<link rel="canonical" href="https://chainstack.criptoinversiones.net/validacion.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C3527'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23C9A227' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23C9A227'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="activos/tokens-v1.css">
+<link rel="stylesheet" href="activos/estilos-v1.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="interior">
+    <a class="marca" href="index.html">Chainstack<span class="punto">.</span></a>
+    <p class="lema">Atlas Web3 de referencia y espejo de validación del modelo monetario de Cripto Inversiones.</p>
+    <nav class="nav-principal">
+        <a href="index.html">Portada</a>
+        <a href="mapa.html">El mapa</a>
+        <a href="validacion.html" class="activa">Validación</a>
+        <a href="demostracion.html">Demostración</a>
+        <a href="cumplimiento.html">Cumplimiento</a>
+        <a href="aportes.html">Aportes</a>
+    </nav>
+  </div>
+</header>
+<main class="pagina">
+<span class="etiqueta">Comparación</span>
+<h1>Validación: el mapa contra la casa</h1>
+<p>Cada dominio del atlas se cruza con el componente real de la casa y recibe un veredicto: <strong>Cubierto</strong> (existe componente propio alineado), <strong>Parcial</strong> (existe, incompleto o en construcción), <strong>No aplica (decisión)</strong> (excluido por una decisión consciente y citada), <strong>Hueco</strong> (el mapa lo trata como territorio y la casa no tiene nada: es un hallazgo), <strong>Extensión propia</strong> (invención de la casa que el mapa no contiene) y <strong>A verificar</strong> (el estado no consta en las fuentes). La matriz valida amplitud y terminología, no corrección ni seguridad.</p>
+<p>Advertencia de lectura: «Cubierto» significa diseño construido y verificado en red de pruebas, no operación en producción.</p>
+<section class="seccion">
+  <div class="cabecera-seccion"><h2>Parte A — Todos los desarrollos</h2></div>
+  <h3>A.1 Fundamentos (`basic/`)</h3>
+<div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">Conceptos base: cadena, cuentas, claves (基础概念）</td><td>Billetera creadora 0x1C59…3F49; doctrina de llaves (la DEV solo vive en la PC)</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Práctica operativa en todos los despliegues de la serie de contratos</td></tr>
+<tr><td class="dominio">Consenso: PoW, PoS, DPoS, PBFT y otros （共识）</td><td>Usuario de BSC (Parlia); no opera validadores</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">El sistema se construye sobre el consenso de BSC, no lo implementa</td></tr>
+<tr><td class="dominio">Red P2P y nodos (P2P网络）</td><td>Sin nodo BSC propio verificado; se opera contra RPC públicos</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">La lectura de cadena depende de semillas públicas de BSC</td></tr>
+<tr><td class="dominio">Estructura de bloques y datos; árbol de Merkle (区块结构 / 默克尔树）</td><td>Hash de documentos anclado en cadena (proyecto de contratos respaldados)</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">El anclaje por hash es pieza central del LegalContractRegistry</td></tr>
+<tr><td class="dominio">Tokens: clasificación, emisión y estándares (Token)</td><td>GOLDT, GOLDVE, serie _g (CommodityRegistry), serie _f (FiatF)</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">GoldTokenBase propia; 34 contratos verificados + 161 clones FiatF</td></tr>
+<tr><td class="dominio">RWA: activos del mundo real tokenizados (RWA)</td><td>Oro (GOLDT, GOLDVE gramo) y 77 símbolos de mercancías</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">La entrada del mapa cubre tokenización, divisibilidad y cumplimiento: los tres ejes del diseño propio</td></tr>
+<tr><td class="dominio">Seguridad de contratos inteligentes （智能合约安全）</td><td>Batería de pruebas derivada de la documentación antes de desplegar</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Suite completa 477/0/1 en la capa de usabilidad v2.1; PDC repetida y perfecta</td></tr>
+<tr><td class="dominio">Auditoría de contratos （合约审计）</td><td>Verificación pública Sourcify + BSCScan (exact_match), panel interdisciplinario</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">34 contratos verificados en ambas fuentes; Ethernaut y Plamen como material de estudio</td></tr>
+<tr><td class="dominio">Monitorización de contratos （合约监控）</td><td>Vigilantes deterministas (scripts sin LLM, alerta ntfy)</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">La vigilancia cubre servicios y procesos; la monitorización de eventos de contratos es parcial</td></tr>
+<tr><td class="dominio">Billeteras multifirma y multisig (多签 / 多签钱包）</td><td>—</td><td><span class="chip chip--hueco">Hueco</span></td><td class="nota">Tesorería y despliegues operan con la llave única del creador; no hay multisig (Safe u otro) en uso</td></tr>
+<tr><td class="dominio">Billeteras de hardware (Ledger, Trezor, KeyStone…)</td><td>—</td><td><span class="chip chip--verificar">A verificar</span></td><td class="nota">No consta en las fuentes si Edson usa una billetera de hardware</td></tr>
+<tr><td class="dominio">Billeteras de navegador y custodia (插件钱包 / 托管钱包 / 钱包）</td><td>MetaMask (ceremonia de firma por QR); custodia propia en la PC</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">La firma ocurre solo en la PC de Edson; nada de custodia de terceros</td></tr>
+<tr><td class="dominio">Préstamos flash （闪电贷）</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Concepto DeFi excluido por la doctrina de 2026-12-01: sin modelos DeFi (nada de AMM/LP/yield)</td></tr>
+<tr><td class="dominio">Servicios de nodos (Alchemy, Infura, QuickNode)</td><td>RPC públicos de BSC + infraestructura propia</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Sin proveedor de nodos contratado que conste; la regla de replicabilidad prefiere infraestructura propia</td></tr>
+<tr><td class="dominio">Plataformas de despliegue （部署平台）</td><td>Docker en hpserver; Hostinger para lo .net; regla «toda versión nueva solo en Docker»</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Doctrina de despliegue escrita y aplicada (2026-11-28)</td></tr>
+<tr><td class="dominio">DApp y desarrollo de DApp (DApp / DAPP开发）</td><td>Consola Web3 contratos.criptoinversiones.org; python-dapp-casa (en curso)</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Consola viva sobre la capa v2.1; dApp propia en reconstrucción con el estándar de la casa</td></tr>
+<tr><td class="dominio">Escalado básico: rollups, canales de estado, cadenas laterales (Rollup / 状态通道 / 侧链）</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">El sistema vive en la L1 de BSC; no hay L2 ni cadena lateral propia ni plan de tenerla</td></tr>
+</tbody></table></div><hr class="regla-fina"><h3>A.2 Ethereum y EVM (`eth/`)</h3>
+<div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">EVM y bytecode (EVM / EVM字节码）</td><td>Contratos Solidity compilados y verificados por bytecode</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Verificación exact_match en Sourcify contra el bytecode desplegado</td></tr>
+<tr><td class="dominio">Clientes de Ethereum (Geth, Reth, Besu, Nethermind…)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">La casa opera en BSC, no mantiene clientes de Ethereum</td></tr>
+<tr><td class="dominio">Gas y EIP-1559 (gas)</td><td>Estimado de gas medido desde el bytecode real para mainnet</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Estimado 2026-12-01: ecosistema completo ≈ 57,5 M de gas ≈ 1,63 USD a 0,05 gwei</td></tr>
+<tr><td class="dominio">Mempool (mempool)</td><td>Bots del ejercicio de validación; estudio de bundles</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Conocimiento aplicado en testnet; sin infraestructura de mempool propia</td></tr>
+<tr><td class="dominio">MEV y front-running (MEV Boost / defi/Front-running)</td><td>Fork web3-flashbots clonado como estudio</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Solo estudio (en BSC no hay Flashbots como tal); sin estrategia MEV propia</td></tr>
+<tr><td class="dominio">Layer 2 y rollups (OP Rollup, ZK Rollup, layer2s/)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Fuera del perímetro: la casa es BSC L1</td></tr>
+<tr><td class="dominio">Modularidad y disponibilidad de datos (modular, DA, Celestia, EigenDA)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Arquitectura monolítica de BSC asumida; sin componente modular propio</td></tr>
+<tr><td class="dominio">Solidity (Solidity)</td><td>Toda la pila de contratos de la casa</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">34 contratos + serie FiatF escritos en Solidity con Foundry</td></tr>
+<tr><td class="dominio">Foundry (Foundry)</td><td>forge / cast / anvil: batería, despliegues y simulaciones</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Herramienta de trabajo diaria verificada en PC y VM</td></tr>
+<tr><td class="dominio">Hardhat (Hardhat)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Foundry es la herramienta de la casa; Hardhat no se usa</td></tr>
+<tr><td class="dominio">OpenZeppelin (OpenZeppelin)</td><td>—</td><td><span class="chip chip--verificar">A verificar</span></td><td class="nota">No consta uso directo de librerías OZ en el código propio (base propia GoldTokenBase); Ethernaut es su fork de estudio</td></tr>
+<tr><td class="dominio">Fábricas de contratos （合约工厂）</td><td>FiatFFactory idempotente; FiatGFactory; siembra del CommodityRegistry</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Patrón central de la serie fiduciaria: una implementación maestra y clones</td></tr>
+<tr><td class="dominio">Actualización de contratos y proxies （合约升级 / ERC1967)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Doctrina de inmutabilidad: base congelada y redespliegue por series versionadas, sin proxies</td></tr>
+<tr><td class="dominio">CREATE2 (create2)</td><td>—</td><td><span class="chip chip--verificar">A verificar</span></td><td class="nota">No consta si las fábricas usan CREATE2 o CREATE convencional</td></tr>
+<tr><td class="dominio">delegatecall y clones mínimos (delegatecall)</td><td>Clones EIP-1167 de FiatF (161 monedas desde una maestra)</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">El patrón de clonación por delegatecall es la base de la serie ISO_f</td></tr>
+<tr><td class="dominio">Optimización de gas (gas优化）</td><td>Clones mínimos; siembras por tramos medidas en testnet</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Lecciones registradas: tope de gas por transacción de la semilla BSC y pausas entre tramos</td></tr>
+<tr><td class="dominio">Herramientas de seguridad en desarrollo （安全工具）</td><td>Batería propia + panel; metodología de Plamen minada como referencia</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">La batería propia existe y se ejecuta; la capa de análisis estático tipo Slither está en integración</td></tr>
+<tr><td class="dominio">web3.py (web3.py)</td><td>Fork propio de web3.py (v8.0.0b4) instalado en hpserver</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Verificado en vivo contra BSC testnet; es la herramienta de lectura del servidor</td></tr>
+<tr><td class="dominio">Librerías JS: ethers.js, Web3.js (ethers / Web3.js)</td><td>Lector Web3 propio de la consola y del sitio goldt (addresses-v3.js)</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Front propio en JS directo, sin librería mayor de por medio</td></tr>
+<tr><td class="dominio">Wagmi, RainbowKit, Viem （开发）</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">La consola Web3 es desarrollo propio; no se adoptan frameworks de conexión ajenos</td></tr>
+<tr><td class="dominio">MetaMask (MetaMask)</td><td>Ceremonia de firma humana por QR con MetaMask</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Diseño de firma de contratos respaldados: un rol, un equipo, una sesión</td></tr>
+<tr><td class="dominio">WalletConnect (WalletConnect)</td><td>—</td><td><span class="chip chip--verificar">A verificar</span></td><td class="nota">Aparece en el estudio de plugins (donaciones), no consta integrado en la pasarela propia</td></tr>
+<tr><td class="dominio">Firma fuera de línea （离线签名）</td><td>Firma solo en la PC de Edson, con la llave que nunca sale de ella</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Regla de custodia aplicada en todos los despliegues</td></tr>
+<tr><td class="dominio">ERC-20 (erc20)</td><td>Toda la familia de tokens de la casa</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">GOLDT, GOLDVE, USD_g, serie _f: variantes ERC-20 con base propia</td></tr>
+<tr><td class="dominio">ERC-721 y ERC-1155 (NFT)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Perímetro monetario y documental; no hay línea NFT en el sistema</td></tr>
+<tr><td class="dominio">ERC-4626 (bóvedas con rendimiento)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Las bóvedas propias no pagan rendimiento: yield excluido por doctrina 2026-12-01</td></tr>
+<tr><td class="dominio">ERC-2612 (permit)</td><td>—</td><td><span class="chip chip--verificar">A verificar</span></td><td class="nota">No consta si GoldTokenBase implementa permit</td></tr>
+<tr><td class="dominio">ERC-4337 (abstracción de cuentas)</td><td>—</td><td><span class="chip chip--hueco">Hueco</span></td><td class="nota">La identidad avanza por passkeys propias (Validador), sin capa de cuentas inteligentes ERC-4337</td></tr>
+<tr><td class="dominio">Resto de EIP/ERC (1271, 165, 2535, 2771, 404, 6551, 6909, 7702…)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Fuera del perímetro actual del sistema</td></tr>
+<tr><td class="dominio">EIP-712 (firmas tipadas)</td><td>BatchSettlement: intenciones firmadas EIP-712 a precio uniforme</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Patrón de liquidación del FOREX y de las peticiones</td></tr>
+<tr><td class="dominio">EIP-191 (firma de mensajes)</td><td>Firmas personales en la ceremonia y la consola</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">La validez de la firma es criptográfica, no de sesión (historia 0005)</td></tr>
+<tr><td class="dominio">AMM y DEX (defi/AMM, 生态应用/DEX, Uniswap)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Doctrina 2026-12-01: sin modelos DeFi en los modelos ni en los códigos de la casa</td></tr>
+<tr><td class="dominio">Préstamos DeFi, LSD y restaking (Lending, LSD, Restaking)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Misma exclusión doctrinal; el estudio Kyber/Uniswap quedó solo anotado</td></tr>
+<tr><td class="dominio">Agregadores de DEX (DEX聚合器）</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Sin agregadores: el canje propio es el FOREX de firmas</td></tr>
+<tr><td class="dominio">Intenciones (defi/Intent)</td><td>BatchSettlement de intenciones firmadas con ventana de 60 s</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">La casa implementa el patrón de intenciones con diseño propio</td></tr>
+<tr><td class="dominio">Oráculos en DeFi (defi/预言机）</td><td>Oráculo propio (ver capa de aplicación)</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">No depende de oráculos DeFi de terceros</td></tr>
+<tr><td class="dominio">Monedas estables de terceros (DAI, USDC, USDT)</td><td>Referencia de precio y pares del Oráculo (USDT/USD)</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Se usan como referencia de cotización; no son activo interno del sistema</td></tr>
+</tbody></table></div><hr class="regla-fina"><h3>A.3 Bitcoin (`bitcoin/`)</h3>
+<div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">Fundamentos: UTXO, script, Taproot, BIP 32/39/44 (基础概念 / bips)</td><td>Uso indirecto: billeteras estándar y operación P2P en Binance</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Conocimiento operativo como usuario; sin desarrollo sobre Bitcoin</td></tr>
+<tr><td class="dominio">Lightning Network y L2 de Bitcoin （二层扩容 / 闪电网络）</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Sin pagos por Lightning ni L2 de Bitcoin en el sistema</td></tr>
+<tr><td class="dominio">Protocolos sobre Bitcoin (Ordinals, BRC-20, Runes, RGB)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Fuera del perímetro EVM de la casa</td></tr>
+</tbody></table></div><hr class="regla-fina"><h3>A.4 Solana, Move, Starknet y otras cadenas (`solana/`, `move/`, `Starknet/`, `other/`)</h3>
+<div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">BNB Chain (other/BNB)</td><td>Toda la pila: contratos, Oráculo, pasarela, consola</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Es la cadena de la casa (testnet 97 hoy; mainnet 56 por orden expresa)</td></tr>
+<tr><td class="dominio">Solana: SVM, Anchor, SPL, Token-2022 (solana/)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Casa exclusivamente EVM; Solana es territorio ajeno</td></tr>
+<tr><td class="dominio">Move: Aptos y Sui (move/)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Sin desarrollo en Move</td></tr>
+<tr><td class="dominio">Starknet y Cairo (Starknet/)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Sin desarrollo en Starknet</td></tr>
+<tr><td class="dominio">Otras L1 (Avalanche, Polkadot, Cosmos, TON, TRON, Polygon)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Concentración deliberada en BNB Chain</td></tr>
+</tbody></table></div><hr class="regla-fina"><h3>A.5 Criptografía y conocimiento cero (`密码学/`)</h3>
+<div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">Criptografía base: hash, curvas elípticas, firmas （密码学 / 椭圆曲线 / hash)</td><td>ECDSA y keccak en firmas EIP-712/EIP-191 y anclajes</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">La firma es la garantía de validez en todo el sistema documental</td></tr>
+<tr><td class="dominio">ZKP: zkSNARK, zkSTARK, circuitos, zkVM (ZKP/)</td><td>—</td><td><span class="chip chip--hueco">Hueco</span></td><td class="nota">Ninguna capacidad de pruebas de conocimiento cero (p. ej., KYC con privacidad) en el diseño vigente</td></tr>
+<tr><td class="dominio">MPC y Shamir: custodia distribuida (MPC / Shamir密钥共享）</td><td>Invento del custodio de claves (fase de idea)</td><td><span class="chip chip--verificar">A verificar</span></td><td class="nota">El custodio usa cifrado local y ventanas temporales; no consta MPC ni Shamir en su diseño</td></tr>
+<tr><td class="dominio">Criptografía post-cuántica （后量子密码学）</td><td>—</td><td><span class="chip chip--hueco">Hueco</span></td><td class="nota">Sin ruta post-cuántica; hueco compartido con casi toda la industria, de baja urgencia</td></tr>
+<tr><td class="dominio">Cifrado homomórfico (FHE / HE)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Fuera del perímetro del sistema</td></tr>
+</tbody></table></div><hr class="regla-fina"><h3>A.6 Datos e indexación (`data/`)</h3>
+<div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">Exploradores (Etherscan, Blockscout, OKLink)</td><td>Verificación y lectura en BSCScan testnet</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">34 contratos verificados; la consola enlaza al explorador</td></tr>
+<tr><td class="dominio">Indexación y subgrafos (The Graph, 数据索引）</td><td>Tubería propia: web3.py en hpserver + diarios JSONL</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Sin subgrafos; la indexación es propia y aún inmadura</td></tr>
+<tr><td class="dominio">Servicios y analítica de datos (Dune, 数据服务）</td><td>Dashboard del ecosistema (pendiente del ejercicio de validación)</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">El tablero se construirá con los datos del ejercicio de 60 minutos y los bots</td></tr>
+</tbody></table></div><hr class="regla-fina"><h3>A.7 Almacenamiento descentralizado (`去中心化存储/`)</h3>
+<div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">IPFS, Arweave, Filecoin</td><td>Documentos en infraestructura propia (hpserver, Hostinger, Drive)</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Regla de replicabilidad: la fuente de verdad vive en infraestructura propia y portable, sin depender de IPFS</td></tr>
+</tbody></table></div><hr class="regla-fina"><h3>A.8 Capa de aplicación (`应用生态/`)</h3>
+<div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">Oráculos (Oracle/: Chainlink, Pyth como referencia)</td><td>Oráculo propio: API v2 (236 tasas), MCP público, pares en cadena</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Componente de primera clase del sistema; no se consume Chainlink ni Pyth</td></tr>
+<tr><td class="dominio">Billeteras de aplicación (Safe, imToken)</td><td>MetaMask + Validador propio con passkeys</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">La identidad propia avanza; Safe/multisig no adoptado (ver A.1)</td></tr>
+<tr><td class="dominio">Exchanges centralizados （交易所： Binance, OKX)</td><td>Uso como usuario: P2P de Binance; Deriv/MT5 en trading</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Relación de usuario, sin integración técnica propia con CEX</td></tr>
+<tr><td class="dominio">DAO y gobernanza (DAO/, Snapshot)</td><td>Gobernanza propia en cadena: GOLDG + GovernanceMint + GovernanceVault</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Gobernanza por contrato propio; sin DAO comunitaria ni Snapshot</td></tr>
+<tr><td class="dominio">Marketplaces de NFT (Marketplace/)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Sin línea NFT</td></tr>
+<tr><td class="dominio">SocialFi （社交： Lens, Farcaster…)</td><td>Administración de redes sociales propias (Facebook, Instagram, Threads)</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Se publican contenidos en redes Web2; no se usan protocolos SocialFi</td></tr>
+<tr><td class="dominio">Puentes y cross-chain （跨链： LayerZero, Wormhole, CCIP)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Sistema cercado en una sola cadena; los puentes quedan fuera por diseño</td></tr>
+<tr><td class="dominio">Cultura meme (Meme)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Contrario a la línea del sistema monetario respaldado</td></tr>
+<tr><td class="dominio">DeFi de aplicación (DEFI/: Aave, Compound, Pancake…)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Exclusión doctrinal 2026-12-01 (ver A.2)</td></tr>
+</tbody></table></div>
+</section>
+<section class="seccion">
+  <div class="cabecera-seccion"><h2>Parte B — El sistema monetario (cruce fino)</h2></div>
+  <div class="tabla-scroll"><table class="tabla">
+<thead><tr><th>Dominio del mapa</th><th>Componente de la casa</th><th>Veredicto</th><th>Evidencia / nota</th></tr></thead><tbody>
+<tr><td class="dominio">Emisión de tokens y estándares (Token: 发行和标准）</td><td>GoldTokenBase propia, 6 decimales, base congelada</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Una sola base para _g y _f; la base no se toca entre series</td></tr>
+<tr><td class="dominio">Respaldo en activos reales (RWA)</td><td>Oro tokenizado por gramo (GOLDT, GOLDVE) y mercancías</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Respaldo físico declarado como fundamento del sistema</td></tr>
+<tr><td class="dominio">Ancla de valor del respaldo</td><td>Ancla desplegada de prueba (1 000 g); la real ≈ 100 769 331 g espera fijación de Edson vía anchorValue</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">La fijación del ancla real es potestad expresa de Edson, aún pendiente</td></tr>
+<tr><td class="dominio">Registro de mercancías</td><td>CommodityRegistry 0x9B2C…aB33: 77 símbolos _g y 6 índices</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">El mapa trata RWA en genérico; un registro propio de mercancías con índices no existe en el mapa</td></tr>
+<tr><td class="dominio">Serie fiduciaria por código ISO 4217</td><td>FiatF: 161 monedas <code>&lt;ISO&gt;_f</code> sembradas, lista congelada con hash</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Cobertura ISO universal con isoListHash 0x08c4…f95 en FiatFRegistry 0x0126…214a</td></tr>
+<tr><td class="dominio">Nomenclatura de la serie fiduciaria</td><td>Nombre descriptivo corto sin «fiduciario» («Dólar estadounidense», «Bolívar»)</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Decisión de Edson 2026-12-01, 17:12 EST</td></tr>
+<tr><td class="dominio">Oráculo de precios （预言机 / Oracle)</td><td>Oráculo propio: pares en cadena, API v2, MCP; doble tasa BCV y paralelo</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Toda respuesta de intercambio muestra tasa oficial y paralela (regla de la casa)</td></tr>
+<tr><td class="dominio">Frescura del precio del Oráculo</td><td>Validez por «marca del día»; corrección en preparación</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Hallazgo del ejercicio: a medianoche los pares quedan «no actualizados» y la cristalización revierte</td></tr>
+<tr><td class="dominio">Firmas tipadas EIP-712 (eips/EIP712)</td><td>BatchSettlement e intenciones del FOREX</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Liquidación atómica a precio uniforme bajo premisa de firmas</td></tr>
+<tr><td class="dominio">Fábricas y clones EIP-1167 （合约工厂 / delegatecall)</td><td>FiatFFactory + implementación maestra bloqueada</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">161 clones desde una sola implementación verificada</td></tr>
+<tr><td class="dominio">Registro como fuente de verdad</td><td>FiatFRegistry: lista ISO, flag <code>deprecated</code>, <code>tienePar</code> derivado del Oráculo</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">El registro manda; la pasarela se regenera desde él con paridad de forma</td></tr>
+<tr><td class="dominio">Bóvedas de custodia del respaldo</td><td>Vault perpetua sin retiro (99 %), GovernanceVault 0x02b2…529C sin función de retiro</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Bóveda que no se puede vaciar: no es un patrón del mapa</td></tr>
+<tr><td class="dominio">Cristalización (BNB → token _g)</td><td>MesaCristalizacion 0xeb0a…7327; reparto 99/1; mínimo 1 BNB en producción</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Mecanismo canónico fijado por Edson (historia 0059); en testnet opera con mBNB</td></tr>
+<tr><td class="dominio">Comisión del 1 % en transferencias</td><td>CommissionVault solo-creador; 1 % también por encima en servicios</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">El 1 % es el motor de demanda: se captura en BNB y se recoloca dentro de la cerca</td></tr>
+<tr><td class="dominio">Canje entre monedas (FOREX)</td><td>Ventana de 60 s, precio uniforme, liquidación por lotes firmados</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Equivalente a pool sin AMM: diseño propio sobre BatchSettlement</td></tr>
+<tr><td class="dominio">Puertas de acuñación con KYC</td><td>Mint de _f solo contra ingreso de fondos con KYC (en Venezuela, VES en efectivo o bancario)</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Premisa vigente del mecanismo (historia 0070); el mapa no contempla puertas KYC</td></tr>
+<tr><td class="dominio">Cumplimiento y KYC/AML como capa</td><td>Declaración del aporte _f con KYC, no reembolsable</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">El mapa apenas cubre cumplimiento: aquí es capa fundacional, no accesorio</td></tr>
+<tr><td class="dominio">Política monetaria (emisión contra respaldo, señoreaje)</td><td>Emisión solo contra cristalización o ingreso KYC; el 1 % se monetiza como renta de señoreaje</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">El mapa no tiene teoría monetaria: la doctrina es de la casa</td></tr>
+<tr><td class="dominio">Gobernanza del sistema</td><td>GOLDG 0x5cb2…1A35 + GovernanceMint 0xbb62…Ba810 + GovernanceVault</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Gobernanza en cadena con bóveda sin retiro; modelo propio sobre el patrón DAO del mapa</td></tr>
+<tr><td class="dominio">Pagos y pasarela</td><td>GOLDT Pay (v1.8.5 publicada; v1.9.0 candidata), gateway Web3, registro v2</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Pasarela propia con registro regenerable desde FiatFRegistry</td></tr>
+<tr><td class="dominio">Escrow de pagos</td><td>ExpedientePaymentEscrow 0xEc01…a02A con doble confirmación y árbitro inmutable</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Invocación obligada: ninguna liberación de fondos sin pasar por el contrato</td></tr>
+<tr><td class="dominio">Escrow de consignación de mercancías</td><td>CommodityConsignmentEscrow 0x3904…98D + LotRegistry 0x56bE…fcdb</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Caso rector: consignación de maíz a 30 días con precio del Oráculo al inicio y al cierre</td></tr>
+<tr><td class="dominio">Escrow de campañas y registro de activos</td><td>CampaignEscrow (n.º 7) y AssetRegistry (n.º 8) de la capa de usabilidad</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Diseñados y en espera; aún no desplegados</td></tr>
+<tr><td class="dominio">Contratos legales en cadena</td><td>LegalContractRegistry 0x331d…8fC7 + documento PDF con hash anclado</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Proyecto de contratos respaldados por tokens: el PDF y la instancia en cadena son una sola captura</td></tr>
+<tr><td class="dominio">Garantías unilaterales</td><td>HoldVault: bloqueo 99/1 como garantía (no es escrow entre partes)</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Distinción doctrinal propia: garantía ≠ escrow</td></tr>
+<tr><td class="dominio">Crédito de gas</td><td>GasCreditVault: patrón de crédito redimible ya desplegado</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Reutilizado como patrón del dólar administrativo redimible por el creador</td></tr>
+<tr><td class="dominio">Custodia operativa de claves</td><td>Llave de despliegue solo en la PC; firma nunca fuera de ella</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Práctica sólida pero de llave única: sin multisig ni respaldo distribuido</td></tr>
+<tr><td class="dominio">Custodio de claves por ventanas (invento)</td><td>Medio extraíble cifrado, firma remota sin exportar, ventanas con latido</td><td><span class="chip chip--extension">Extensión propia</span></td><td class="nota">Fase de idea, confidencial; entregas de X1/X2/X3 vencen 2026-12-04</td></tr>
+<tr><td class="dominio">Identidad de participantes</td><td>Validador (id.criptoinversiones.org) con passkeys</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">Falta solo la ceremonia de passkey de Edson; no se generan más enlaces hasta que la pida</td></tr>
+<tr><td class="dominio">Datos e indexación del sistema monetario</td><td>Diarios JSONL del ejercicio + tubería web3.py; dashboard pendiente</td><td><span class="chip chip--parcial">Parcial</span></td><td class="nota">El tablero del ecosistema se construye tras el ejercicio de validación</td></tr>
+<tr><td class="dominio">Seguridad del sistema monetario</td><td>Batería previa a despliegue + verificación pública doble</td><td><span class="chip chip--cubierto">Cubierto</span></td><td class="nota">Ningún despliegue sin batería derivada de la documentación (regla de la casa)</td></tr>
+<tr><td class="dominio">Liquidez externa y puentes （跨链 / AMM)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">La cerca impide listar los tokens fuera: la liquidez es interna por diseño</td></tr>
+<tr><td class="dominio">Rendimiento al tenedor (yield)</td><td>—</td><td><span class="chip chip--no-aplica">No aplica (decisión)</span></td><td class="nota">Sin yield ni intereses: exclusión doctrinal expresa</td></tr>
+<tr><td class="dominio">Nodo propio e independencia de RPC</td><td>—</td><td><span class="chip chip--hueco">Hueco</span></td><td class="nota">El sistema monetario lee la cadena por RPC públicos; no hay nodo BSC propio verificado</td></tr>
+</tbody></table></div>
+</section>
+<section class="seccion">
+  <div class="cabecera-seccion"><h2>Hallazgos — los huecos reales, por importancia</h2></div>
+  <ol class="lista-hallazgos"><li><strong>Sin nodo BSC propio verificado</strong> (A.1, B). El sistema monetario lee y verifica la cadena a través de RPC públicos de terceros. Implicación: la disponibilidad y la confianza en los datos dependen de fuera; un nodo propio (o un proveedor contratado y auditado) es la pieza de infraestructura que falta para hablar de soberanía completa.</li>
+<li><strong>Llave única sin multisig</strong> (A.1, B). Tesorería, despliegues y gobernanza cuelgan de una sola llave en una sola PC. Implicación: es el punto único de fallo de todo el sistema; el mapa lo da por resuelto con multifirma y la casa aún no tiene respuesta operativa (el custodio está en fase de idea).</li>
+<li><strong>Frescura del Oráculo por marca del día</strong> (B, Parcial). La validez del precio expira a medianoche y las operaciones revientan hasta que alguien refresca la marca. Implicación: un sistema monetario no puede depender de un refresco manual diario; la corrección ya está en preparación y es previa a mainnet.</li>
+<li><strong>Indexación y analítica inmaduras</strong> (A.6, B). Sin subgrafos ni capa de indexación consolidada: el dashboard del ecosistema depende de una tubería propia aún bloqueada tras el ejercicio de validación. Implicación: sin datos propios ordenados no hay supervisión monetaria seria ni tablero público.</li>
+<li><strong>Sin cuentas inteligentes (ERC-4337)</strong> (A.2). La identidad avanza por el Validador con passkeys, pero los participantes no tienen cuentas programables. Implicación: límites futuros en recuperación de cuentas, pagos patrocinados y experiencia de usuario del ecosistema.</li>
+<li><strong>Sin capacidad ZKP</strong> (A.5). No hay forma de probar cumplimiento (KYC) sin exponer los datos del participante. Implicación: la privacidad del cumplimiento queda apoyada en procesos, no en criptografía; es una deuda si el sistema escala a terceros.</li>
+<li><strong>Sin ruta post-cuántica</strong> (A.5). Hueco menor y casi universal en la industria. Implicación: ninguna hoy; conviene solo dejarlo registrado para revisión anual.</li></ol>
+</section>
+<section class="seccion">
+  <div class="cabecera-seccion"><h2>Extensiones propias — donde el sistema supera al mapa</h2></div>
+  <ul><li><strong>La cerca</strong>: membresía personal e intransferible, con todo el intercambio firmado en cadena dentro del perímetro.</li>
+<li><strong>El 1 % como motor de demanda</strong>: comisión en transferencias y servicios, capturada y recolocada a manos nuevas dentro de la cerca; señoreaje como renta del sistema.</li>
+<li><strong>La cristalización 99/1</strong>: emisión contra BNB con el 99 % preso en una bóveda perpetua sin función de retiro.</li>
+<li><strong>La serie ISO_f universal</strong>: 161 monedas fiduciarias por código ISO 4217, con lista congelada por hash y registro como única fuente de verdad.</li>
+<li><strong>La doble tasa por regla</strong>: toda respuesta de intercambio muestra la tasa oficial BCV y la paralela, siempre juntas.</li>
+<li><strong>El FOREX de firmas</strong>: ventana de 60 segundos a precio uniforme con liquidación atómica por lotes, sin AMM ni pools.</li>
+<li><strong>El CommodityRegistry propio</strong>: 77 símbolos de mercancías y 6 índices como capa del sistema, no como tokens sueltos.</li>
+<li><strong>Las puertas KYC de acuñación</strong>: ningún _f nace sin ingreso de fondos identificado; en Venezuela se recibe VES en efectivo o bancario contra esa puerta.</li>
+<li><strong>Los contratos respaldados por tokens</strong>: documento PDF e instancia en cadena como una sola captura, con liquidación contra el hash del contrato.</li>
+<li><strong>El custodio de claves por ventanas</strong>: custodia local cifrada con firma remota sin exportar la llave y ventanas temporales con latido (fase de idea).</li></ul>
+</section>
+<section class="seccion">
+  <div class="cabecera-seccion"><h2>Límites de esta validación</h2></div>
+  <p>Esta matriz valida <strong>amplitud y terminología</strong>: que ningún dominio entero del territorio Web3 falte sin decisión, y que cada pieza de la casa se nombre con el vocabulario estándar. <strong>No valida corrección ni seguridad</strong>: eso lo hacen la batería de pruebas, la verificación pública de contratos y el panel interdisciplinario, caso por caso. El mapa es un wiki comunitario de profundidad desigual, escrito en chino y centrado en Ethereum, mientras la casa vive en BSC: varios «No aplica» son consecuencia de esa diferencia de territorio, no carencias. Donde las fuentes no constaban, el veredicto es «A verificar» y no una afirmación.</p>
+</section>
+</main>
+<footer class="pie">
+  <div class="interior">
+    <div>
+      <h4>El atlas</h4>
+      <p>Atlas Web3 (Web3 百科图谱) de la comunidad LearnBlockchain (登链社区), reproducido con crédito y bajo su licencia (GPL v2).</p>
+      <p><a href="https://learnblockchain.cn/maps/Roadmap">Ver el proyecto original</a></p>
+    </div>
+    <div>
+      <h4>La casa</h4>
+      <p>La matriz de validación, los datos del modelo y este sitio son aportes de Edson Solorzano — Cripto Inversiones, generados desde el repositorio (rama <code>aportes-casa</code>).</p>
+      <p>Contacto institucional: <a href="mailto:contacto@criptoinversiones.net">contacto@criptoinversiones.net</a></p>
+    </div>
+    <div>
+      <h4>Estado</h4>
+      <p>Sistema en red de pruebas (BNB Smart Chain testnet, cadena 97). Instantánea documental del 2026-12-01.</p>
+      <p>Sin oferta pública ni captación: ver <a href="cumplimiento.html">Cumplimiento</a>.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aportes · Chainstack · Atlas y espejo de validación</title>
+<meta name="description" content="Sitio documental del modelo monetario de Cripto Inversiones: el atlas Web3 de referencia y la validación de la casa contra ese mapa, generados desde el repositorio.">
+<link rel="canonical" href="https://chainstack.criptoinversiones.net/aportes.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C3527'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23C9A227' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23C9A227'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="activos/tokens-v1.css">
+<link rel="stylesheet" href="activos/estilos-v1.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="interior">
+    <a class="marca" href="index.html">Chainstack<span class="punto">.</span></a>
+    <p class="lema">Atlas Web3 de referencia y espejo de validación del modelo monetario de Cripto Inversiones.</p>
+    <nav class="nav-principal">
+        <a href="index.html">Portada</a>
+        <a href="mapa.html">El mapa</a>
+        <a href="validacion.html">Validación</a>
+        <a href="demostracion.html">Demostración</a>
+        <a href="cumplimiento.html">Cumplimiento</a>
+        <a href="aportes.html" class="activa">Aportes</a>
+    </nav>
+  </div>
+</header>
+<main class="pagina">
+<span class="etiqueta">Cómo se construye esto</span>
+<h1>Aportes: de este repositorio salen los resultados</h1>
+<p>Este sitio no se escribe a mano: se <strong>genera desde el repositorio</strong> que aloja el atlas. El fork recibe los aportes de la casa en una carpeta y una rama propias, sin tocar una sola entrada original del mapa.</p>
+
+<section class="seccion">
+  <div class="cabecera-seccion"><h2>El área de aportes</h2></div>
+  <div class="tabla-scroll"><table class="tabla">
+    <thead><tr><th>Ruta en el repositorio</th><th>Qué contiene</th></tr></thead>
+    <tbody>
+      <tr><td class="dominio"><code>aportes-casa/matriz/</code></td><td class="nota">La matriz de validación: el cruce completo entre el mapa y el sistema de la casa, con sus veredictos.</td></tr>
+      <tr><td class="dominio"><code>aportes-casa/resultados/</code></td><td class="nota">Instantáneas de los resultados de los desarrollos (repos estudiados e implementados, con veredicto) que alimentan la comparación.</td></tr>
+      <tr><td class="dominio"><code>aportes-casa/datos/</code></td><td class="nota">Datos pequeños y auditables: resumen del modelo, piezas desplegadas con sus direcciones, etiquetas del mapa y textos de cumplimiento.</td></tr>
+      <tr><td class="dominio"><code>sitio/</code></td><td class="nota">El generador determinista (Python, solo biblioteca estándar), las plantillas y el sistema de diseño atómico del sitio.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="seccion">
+  <div class="cabecera-seccion"><h2>El flujo de publicación</h2></div>
+  <ol>
+    <li>Se actualiza la fuente: la matriz, los resultados o los datos, en la rama <code>aportes-casa</code>.</li>
+    <li>Se ejecuta <code>python3 sitio/generar.py</code>: el generador lee el árbol del atlas, la matriz y los datos, y reconstruye el sitio completo en <code>sitio/dist/</code>.</li>
+    <li>Se publica el contenido de <code>dist/</code> en el alojamiento. Mismo insumo, mismo sitio: la generación es determinista y reproducible por cualquiera con el repositorio.</li>
+  </ol>
+</section>
+
+<section class="seccion">
+  <div class="cabecera-seccion"><h2>Reglas del área</h2></div>
+  <ul>
+    <li>El atlas original no se modifica: las 513 entradas permanecen intactas y acreditadas a la comunidad LearnBlockchain (GPL v2).</li>
+    <li>Nada de secretos: solo direcciones públicas de red de pruebas y documentación verificable.</li>
+    <li>Toda afirmación del sitio debe poder comprobarse desde el propio repositorio o desde el explorador público enlazado.</li>
+  </ul>
+</section>
+</main>
+<footer class="pie">
+  <div class="interior">
+    <div>
+      <h4>El atlas</h4>
+      <p>Atlas Web3 (Web3 百科图谱) de la comunidad LearnBlockchain (登链社区), reproducido con crédito y bajo su licencia (GPL v2).</p>
+      <p><a href="https://learnblockchain.cn/maps/Roadmap">Ver el proyecto original</a></p>
+    </div>
+    <div>
+      <h4>La casa</h4>
+      <p>La matriz de validación, los datos del modelo y este sitio son aportes de Edson Solorzano — Cripto Inversiones, generados desde el repositorio (rama <code>aportes-casa</code>).</p>
+      <p>Contacto institucional: <a href="mailto:contacto@criptoinversiones.net">contacto@criptoinversiones.net</a></p>
+    </div>
+    <div>
+      <h4>Estado</h4>
+      <p>Sistema en red de pruebas (BNB Smart Chain testnet, cadena 97). Instantánea documental del 2026-12-01.</p>
+      <p>Sin oferta pública ni captación: ver <a href="cumplimiento.html">Cumplimiento</a>.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

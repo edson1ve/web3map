@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chainstack · Atlas y espejo de validación</title>
+<meta name="description" content="Sitio documental del modelo monetario de Cripto Inversiones: el atlas Web3 de referencia y la validación de la casa contra ese mapa, generados desde el repositorio.">
+<link rel="canonical" href="https://chainstack.criptoinversiones.net/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C3527'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23C9A227' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23C9A227'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="activos/tokens-v1.css">
+<link rel="stylesheet" href="activos/estilos-v1.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="interior">
+    <a class="marca" href="index.html">Chainstack<span class="punto">.</span></a>
+    <p class="lema">Atlas Web3 de referencia y espejo de validación del modelo monetario de Cripto Inversiones.</p>
+    <nav class="nav-principal">
+        <a href="index.html" class="activa">Portada</a>
+        <a href="mapa.html">El mapa</a>
+        <a href="validacion.html">Validación</a>
+        <a href="demostracion.html">Demostración</a>
+        <a href="cumplimiento.html">Cumplimiento</a>
+        <a href="aportes.html">Aportes</a>
+    </nav>
+  </div>
+</header>
+<main class="pagina">
+<section class="portada-hero">
+  <span class="etiqueta">Documentación y demostración del modelo</span>
+  <h1>Un atlas Web3, y el espejo donde esta casa se valida contra él.</h1>
+  <p class="bajada">Este sitio reúne dos cosas: el atlas Web3 de la comunidad LearnBlockchain —513 entradas que mapean la tecnología completa— y los resultados de nuestros desarrollos cruzados contra ese mapa, veredicto a veredicto. Incluye la documentación del modelo monetario de Cripto Inversiones y su demostración en red de pruebas.</p>
+  <p><span class="aviso-testnet">Estado: red de pruebas (BNB Smart Chain testnet, cadena 97). Sin operación en red principal.</span></p>
+</section>
+
+<section class="seccion">
+  <div class="cabecera-seccion"><span class="num-seccion">01</span><h2>El modelo, en breve</h2></div>
+  <div class="rejilla">
+<article class="tarjeta">
+      <span class="numero">01</span>
+      <h3>La cerca</h3>
+      <p>Perímetro cerrado de participantes identificados. La membresía pertenece a la persona, no al agente; todo intercambio dentro de la cerca se firma en cadena y se concilia bloque a bloque. Nada se lista fuera: la liquidez es interna por diseño.</p>
+    </article>
+<article class="tarjeta">
+      <span class="numero">02</span>
+      <h3>El Oráculo</h3>
+      <p>Fuente propia de precios: pares en cadena, API v2 con 236 tasas y MCP público. Toda respuesta de intercambio muestra siempre dos tasas juntas: la oficial del BCV y la paralela. Ningún precio del sistema depende de un oráculo de terceros.</p>
+    </article>
+<article class="tarjeta">
+      <span class="numero">03</span>
+      <h3>Cristalización 99/1</h3>
+      <p>La emisión de tokens de la serie _g nace contra BNB: el 99 % queda preso en una bóveda perpetua sin función de retiro y el 1 % va a la bóveda de comisiones, retirable solo por el creador. Emitir es respaldar, no imprimir.</p>
+    </article>
+<article class="tarjeta">
+      <span class="numero">04</span>
+      <h3>Serie _g: mercancías</h3>
+      <p>Tokens por gramo y por mercancía sobre una base única (GoldTokenBase, 6 decimales, congelada). El CommodityRegistry propio registra 77 símbolos _g y 6 índices: oro (GOLDT, GOLDVE gramo) y mercancías reales.</p>
+    </article>
+<article class="tarjeta">
+      <span class="numero">05</span>
+      <h3>Serie ISO_f: monedas fiduciarias</h3>
+      <p>161 monedas con el código ISO 4217 y sufijo _f (USD_f, VES_f…), clonadas por EIP-1167 desde una implementación maestra única. La lista está congelada por hash en el FiatFRegistry, única fuente de verdad de la serie.</p>
+    </article>
+<article class="tarjeta">
+      <span class="numero">06</span>
+      <h3>FOREX por firmas</h3>
+      <p>El canje entre monedas no usa pools ni AMM: intenciones firmadas (EIP-712) en una ventana de 60 segundos, a precio uniforme del Oráculo, con liquidación atómica por lotes (BatchSettlement). Firmas, no reservas especulativas.</p>
+    </article>
+<article class="tarjeta">
+      <span class="numero">07</span>
+      <h3>El 1 % como motor</h3>
+      <p>Las transferencias entre personas y los servicios cargan un 1 % en el propio token, capturado y recolocado a manos nuevas dentro de la cerca. Esa comisión es el motor de demanda del sistema y se monetiza como renta de señoreaje.</p>
+    </article>
+<article class="tarjeta">
+      <span class="numero">08</span>
+      <h3>Puertas KYC</h3>
+      <p>Ningún token _f nace sin un ingreso de fondos identificado: el aporte se declara con KYC y no es reembolsable. En Venezuela se recibe VES en efectivo o bancario contra esa puerta. El cumplimiento es capa fundacional, no accesorio.</p>
+    </article>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="cabecera-seccion"><span class="num-seccion">02</span><h2>La demostración en cifras</h2></div>
+  <div class="banda-cifras">
+<div><div class="cifra-numero">161</div><div class="cifra-etiqueta">monedas ISO_f sembradas</div></div>
+<div><div class="cifra-numero">34</div><div class="cifra-etiqueta">contratos verificados (Sourcify y BSCScan, exact_match)</div></div>
+<div><div class="cifra-numero">77 + 6</div><div class="cifra-etiqueta">símbolos _g e índices en el CommodityRegistry</div></div>
+<div><div class="cifra-numero">236</div><div class="cifra-etiqueta">tasas publicadas por el Oráculo (API v2)</div></div>
+  </div>
+  <p style="margin-top:var(--space-4)">Cada pieza citada es verificable en el explorador público de la red de pruebas. <a href="demostracion.html">Ir a la demostración, pieza a pieza</a></p>
+</section>
+<section class="seccion">
+  <div class="cabecera-seccion"><span class="num-seccion">03</span><h2>Lo que el espejo devuelve</h2></div>
+  <p>Validarse contra el mapa también es publicar los huecos. Estos son los tres primeros hallazgos de la matriz, por importancia:</p>
+  <ol class="lista-hallazgos"><li><strong>Sin nodo BSC propio verificado</strong> (A.1, B). El sistema monetario lee y verifica la cadena a través de RPC públicos de terceros. Implicación: la disponibilidad y la confianza en los datos dependen de fuera; un nodo propio (o un proveedor contratado y auditado) es la pieza de infraestructura que falta para hablar de soberanía completa.</li>
+<li><strong>Llave única sin multisig</strong> (A.1, B). Tesorería, despliegues y gobernanza cuelgan de una sola llave en una sola PC. Implicación: es el punto único de fallo de todo el sistema; el mapa lo da por resuelto con multifirma y la casa aún no tiene respuesta operativa (el custodio está en fase de idea).</li>
+<li><strong>Frescura del Oráculo por marca del día</strong> (B, Parcial). La validez del precio expira a medianoche y las operaciones revientan hasta que alguien refresca la marca. Implicación: un sistema monetario no puede depender de un refresco manual diario; la corrección ya está en preparación y es previa a mainnet.</li></ol>
+  <p><a href="validacion.html">Leer la validación completa, dominio a dominio</a></p>
+</section>
+</main>
+<footer class="pie">
+  <div class="interior">
+    <div>
+      <h4>El atlas</h4>
+      <p>Atlas Web3 (Web3 百科图谱) de la comunidad LearnBlockchain (登链社区), reproducido con crédito y bajo su licencia (GPL v2).</p>
+      <p><a href="https://learnblockchain.cn/maps/Roadmap">Ver el proyecto original</a></p>
+    </div>
+    <div>
+      <h4>La casa</h4>
+      <p>La matriz de validación, los datos del modelo y este sitio son aportes de Edson Solorzano — Cripto Inversiones, generados desde el repositorio (rama <code>aportes-casa</code>).</p>
+      <p>Contacto institucional: <a href="mailto:contacto@criptoinversiones.net">contacto@criptoinversiones.net</a></p>
+    </div>
+    <div>
+      <h4>Estado</h4>
+      <p>Sistema en red de pruebas (BNB Smart Chain testnet, cadena 97). Instantánea documental del 2026-12-01.</p>
+      <p>Sin oferta pública ni captación: ver <a href="cumplimiento.html">Cumplimiento</a>.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

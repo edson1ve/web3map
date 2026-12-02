@@ -1,0 +1,45 @@
+/* Nivel 0 — Tokens. Casa de Moneda (criptoinversiones.net).
+   Única fuente de valores visuales del sitio. Ningún otro archivo
+   define colores, tipografías, espaciados ni radios: los consume.
+   Archivo versionado (tokens-v1) por la caché de estáticos del CDN. */
+:root {
+  /* Color */
+  --color-oraculo: #0C3527;
+  --color-oraculo-hondo: #082419;
+  --color-oro: #C9A227;
+  --color-oro-suave: #EFE6C8;
+  --color-papel: #FBFAF6;
+  --color-papel-hondo: #F3F0E6;
+  --color-tinta: #17211C;
+  --color-tinta-suave: #4A5A51;
+  --color-linea: #D8D2C0;
+  --color-exito: #1E7A46;
+  --color-exito-fondo: #E3EFE6;
+  --color-aviso: #B7791F;
+  --color-aviso-fondo: #F7ECD4;
+  --color-error: #B3261E;
+  --color-error-fondo: #F8E7E5;
+  --color-neutro-fondo: #E9EAE4;
+
+  /* Tipografía */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem;
+  --text-lg: 1.25rem; --text-xl: 1.75rem; --text-2xl: 2.5rem; --text-3xl: 3.5rem;
+
+  /* Espaciado (escala 4px) */
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-6: 1.5rem; --space-8: 2rem; --space-12: 3rem; --space-16: 4rem;
+
+  /* Forma y motion */
+  --radius-sm: 4px; --radius-md: 8px;
+  --shadow-1: 0 1px 3px rgba(23, 33, 28, 0.12);
+  --motion-fast: 120ms ease;
+
+  /* Medidas */
+  --ancho-lectura: 72rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion-fast: 0ms; }
+}
