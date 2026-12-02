@@ -1,4 +1,4 @@
-# Índice de componentes — sitio documental Chainstack
+# Índice de componentes — sitio documental Mapa
 
 Regla de la casa: antes de crear un componente, buscar aquí. Al crear o modificar uno, actualizar su fila en el mismo commit. Los componentes de este sitio estático se implementan como funciones de renderizado en `sitio/generar.py` y clases en `sitio/activos/estilos-v1.css`; ningún componente usa valores fuera de `activos/tokens-v1.css` (Nivel 0).
 

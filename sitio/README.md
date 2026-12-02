@@ -1,6 +1,6 @@
 # Sitio documental — generador
 
-Generador estático **determinista** en Python (solo biblioteca estándar) del sitio documental del modelo monetario de la casa, publicado en **chainstack.criptoinversiones.net**.
+Generador estático **determinista** en Python (solo biblioteca estándar) del sitio documental del modelo monetario de la casa, publicado en **mapa.criptoinversiones.net**.
 
 ## Uso
 

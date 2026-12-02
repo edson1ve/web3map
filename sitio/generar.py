@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generador estático determinista del sitio documental Chainstack.
+"""Generador estático determinista del sitio documental Mapa.
 
 Lee el atlas (árbol de carpetas del repositorio), la matriz de validación
 de aportes-casa/matriz/ y los datos de aportes-casa/datos/, y reconstruye
@@ -18,7 +18,7 @@ RAIZ = SITIO.parent
 APORTES = RAIZ / "aportes-casa"
 DATOS = APORTES / "datos"
 DIST = SITIO / "dist"
-BASE_URL = "https://chainstack.criptoinversiones.net/"
+BASE_URL = "https://mapa.criptoinversiones.net/"
 
 PAGINAS = [
     ("index.html", "Portada"),
@@ -81,7 +81,7 @@ def cabecera(activa):
     nav = "\n        ".join(enlaces)
     return f"""<header class="cabecera">
   <div class="interior">
-    <a class="marca" href="index.html">Chainstack<span class="punto">.</span></a>
+    <a class="marca" href="index.html">Mapa<span class="punto">.</span></a>
     <p class="lema">Atlas Web3 de referencia y espejo de validación del modelo monetario de Cripto Inversiones.</p>
     <nav class="nav-principal">
         {nav}

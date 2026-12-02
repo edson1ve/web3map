@@ -14,7 +14,7 @@ El atlas original **no se modifica**: sus 513 entradas quedan intactas en las ca
 
 ## El sitio
 
-El sitio documental **chainstack.criptoinversiones.net** se genera desde este repositorio con el generador determinista de `sitio/`:
+El sitio documental **mapa.criptoinversiones.net** se genera desde este repositorio con el generador determinista de `sitio/`:
 
 ```bash
 python3 sitio/generar.py
